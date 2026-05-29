@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "sensor_id": "sensor_2",
+        "umbral_maximo": 3000,
+        "umbral_minimo": 1000,
+        "activa": true
+    },
+    {
+        "id": 2,
+        "sensor_id": "sensor_1",
+        "umbral_maximo": 3000,
+        "umbral_minimo": 1000,
+        "activa": true
+    },
+    {
+        "id": 3,
+        "sensor_id": "sensor_3",
+        "umbral_maximo": 3000,
+        "umbral_minimo": 1000,
+        "activa": true
+    },
+    {
+        "id": 4,
+        "sensor_id": "sensor_4",
+        "umbral_maximo": 3000,
+        "umbral_minimo": 1000,
+        "activa": true
+    }
+]
